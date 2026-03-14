@@ -43,3 +43,4 @@ knowledge/
 
 # Claude Code memory (local only)
 .claude/
+MEDIUM_ARTICLE.md
