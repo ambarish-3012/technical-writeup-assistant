@@ -1,0 +1,41 @@
+Design future capability modules.
+
+Content Repurposing
+
+Convert article into:
+
+LinkedIn post
+LinkedIn thread
+Carousel outline
+Short teaser
+Dev.to version
+
+Architecture
+
+Article
+↓
+Content Transformer
+↓
+Platform outputs
+
+----------------------------------
+
+Topic Discovery Engine (future)
+
+Suggest topics using:
+
+developer discussions
+technology announcements
+AI trends
+cloud architecture patterns
+
+Each suggestion includes:
+
+title
+angle
+audience
+difficulty
+
+User action:
+
+Generate Article

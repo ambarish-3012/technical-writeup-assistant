@@ -1,0 +1,53 @@
+Add diagram intelligence.
+
+Automatically detect when diagrams improve explanation.
+
+Examples:
+
+request flow
+system architecture
+authentication flow
+event pipelines
+AI agent workflows
+cloud deployment diagrams
+
+----------------------------------
+
+For each diagram produce:
+
+title
+type
+purpose
+nodes
+edges
+caption
+
+----------------------------------
+
+Diagram Types
+
+architecture diagram
+sequence diagram
+flow diagram
+component diagram
+deployment diagram
+data flow diagram
+agent workflow diagram
+
+----------------------------------
+
+Guidelines
+
+Prefer:
+
+1 diagram for short articles
+2 diagrams for medium articles
+3–4 diagrams for deep dives
+
+Diagrams must support:
+
+interactive editing
+SVG export
+PNG export
+Medium embedding
+LinkedIn reuse

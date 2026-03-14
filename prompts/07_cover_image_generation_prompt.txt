@@ -1,0 +1,60 @@
+Design cover image generation.
+
+Provider
+
+Ideogram
+
+----------------------------------
+
+Workflow
+
+Article title available
+↓
+Generate image prompts
+↓
+Generate multiple images
+↓
+User preview
+↓
+User selects image
+↓
+Store locally
+↓
+Attach to article
+
+----------------------------------
+
+Architecture
+
+ImageProvider interface
+
+IdeogramImageProvider
+
+ImagePromptBuilder
+
+CoverImageService
+
+----------------------------------
+
+Features
+
+Generate image variations
+Allow prompt editing
+Allow regeneration
+Store chosen image locally
+
+----------------------------------
+
+Image Style
+
+Professional
+Minimal
+Technical
+Modern
+
+Themes
+
+AI systems
+cloud architecture
+backend systems
+engineering abstractions

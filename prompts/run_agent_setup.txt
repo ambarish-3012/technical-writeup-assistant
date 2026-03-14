@@ -1,0 +1,32 @@
+Follow the prompts in the prompts folder sequentially.
+
+Execution order:
+
+1. prompts/01_main_architecture_prompt.txt
+2. prompts/02_article_writer_brain.txt
+3. prompts/03_publishing_workflow_prompt.txt
+4. prompts/04_project_rules_prompt.txt
+5. prompts/05_content_repurposing_and_topic_discovery.txt
+6. prompts/06_diagram_intelligence_prompt.txt
+7. prompts/07_cover_image_generation_prompt.txt
+8. prompts/08_knowledge_strategy_prompt.txt
+
+For each prompt:
+
+• read it completely
+• understand the requirements
+• integrate them into the system architecture
+• implement incrementally
+
+Important rule:
+
+Do NOT jump directly into coding.
+
+First complete:
+
+1. problem understanding
+2. architecture proposal
+3. stack recommendation
+4. milestone planning
+
+Only then begin implementation.

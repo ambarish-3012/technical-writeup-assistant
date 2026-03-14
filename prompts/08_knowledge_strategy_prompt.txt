@@ -1,0 +1,82 @@
+Define the knowledge grounding strategy.
+
+The system must support multiple knowledge modes.
+
+----------------------------------
+
+Tier 1 – Model Knowledge
+
+The agent must always be able to generate an article using:
+
+user input
+prompt pack
+model reasoning
+
+This ensures the system works even when no external knowledge sources are available.
+
+----------------------------------
+
+Tier 2 – Public/Open Technical Sources
+
+The system may optionally use:
+
+official documentation
+open-source project documentation
+engineering blogs
+framework docs
+cloud documentation
+GitHub documentation
+
+These sources improve factual grounding.
+
+----------------------------------
+
+Tier 3 – Local Knowledge Base
+
+Users may optionally provide a local knowledge folder.
+
+Examples:
+
+knowledge/
+topics/
+patterns/
+examples/
+personal-insights/
+
+The system should synthesize knowledge rather than copying text.
+
+----------------------------------
+
+Knowledge Principles
+
+1 Prefer user notes when available.
+2 Prefer trusted public sources for technical grounding.
+3 Use model reasoning to expand explanations.
+4 Avoid hallucinated framework details.
+5 Prefer architectural insights over transient trends.
+
+----------------------------------
+
+Knowledge Flow
+
+User Topic
+↓
+Topic Analysis
+↓
+Consult Knowledge Sources
+↓
+Outline Generation
+↓
+Article Draft
+↓
+Architect Reasoning Expansion
+↓
+Final Article
+
+----------------------------------
+
+MVP Rule
+
+Avoid complex retrieval systems initially.
+
+Keep knowledge ingestion simple and extensible.

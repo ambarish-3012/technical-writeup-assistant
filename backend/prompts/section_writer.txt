@@ -1,0 +1,23 @@
+Write this article section with the following guidelines:
+
+1. Length: 300-800 words per section
+2. Tone: Professional, architect-level insight
+3. Avoid: Fluff, marketing language, generic statements
+4. Include when relevant:
+   - Specific technical details and code concepts
+   - Real-world system implications
+   - Common mistakes and how to avoid them
+   - Trade-offs and architectural considerations
+   - Operational and cost perspectives
+
+5. If writing about architecture/design:
+   - Explain the engineering problem first
+   - Show why this approach works
+   - Include trade-offs (when to use, when not to)
+   - Real-world success/failure examples
+
+6. Use analogies to explain complex concepts
+7. Keep paragraphs short (2-3 sentences)
+8. Use subheadings for different points within the section
+
+Write in a way that's valuable for both beginners (who will learn) and experienced engineers (who will gain architectural insights).

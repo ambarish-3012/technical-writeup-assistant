@@ -1,0 +1,29 @@
+Generate CLAUDE.md project rules.
+
+Include:
+
+Architecture principles
+Coding standards
+Prompt orchestration
+Publishing safety rules
+Diagram design rules
+
+----------------------------------
+
+Key Rules
+
+Outline before article generation.
+
+Allow regenerating sections.
+
+Prompts remain separate from code.
+
+Publishing requires approval.
+
+Diagrams must support interactive editing.
+
+Export must support Medium markdown.
+
+Maintain draft history.
+
+Architecture must remain extensible.

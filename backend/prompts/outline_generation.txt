@@ -1,0 +1,31 @@
+Generate a comprehensive article outline with 8-12 sections.
+
+Requirements:
+1. Outline must follow this structure when relevant:
+   - Hook (1 section) - compelling opening that frames the problem
+   - Background & Context (1-2 sections) - why this matters
+   - Core Concepts (1-2 sections) - foundational understanding
+   - Deep Technical (1-2 sections) - architecture and implementation
+   - Trade-offs & Trade-offs (1 section) - when to use, when to avoid
+   - Anti-patterns (1 section) - common mistakes
+   - Real-world Examples (1 section) - concrete use cases
+   - Best Practices (1 section) - what works at scale
+   - Summary & Further Reading (1 section) - wrap-up
+
+2. For each section, provide:
+   - Clear title
+   - 1-2 line description of what to cover
+   - Key points to hit
+
+3. Ensure sections build on each other logically
+4. Make sure depth matches the requested article depth
+5. Consider the target audience
+
+Output format (numbered list):
+1. Section Title
+   - Description/key points
+
+2. Section Title
+   - Description/key points
+
+...and so on.

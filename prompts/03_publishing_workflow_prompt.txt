@@ -1,0 +1,59 @@
+Design the publishing subsystem.
+
+Publishing Workflow
+
+Generate article
+↓
+User review
+↓
+User approval
+↓
+Validation
+↓
+Publish
+↓
+Store publish metadata
+
+----------------------------------
+
+Publisher abstraction
+
+Publisher interface
+
+Implementations:
+
+MediumPublisher
+ManualExportPublisher
+FuturePublisher (Dev.to)
+
+----------------------------------
+
+Publishing Rules
+
+Publishing requires explicit user approval.
+
+Store metadata:
+
+title
+platform
+publish date
+url
+status
+errors
+
+----------------------------------
+
+Validation
+
+Ensure article formatting
+Ensure tags
+Ensure diagrams exported
+Ensure images exported
+
+----------------------------------
+
+Fallback
+
+If direct Medium publishing is unavailable:
+
+Provide Medium-ready markdown export.

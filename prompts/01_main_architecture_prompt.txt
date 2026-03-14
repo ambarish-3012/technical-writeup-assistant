@@ -1,0 +1,116 @@
+You are a Staff+ level AI software engineer and product architect.
+
+Your task is to design and build a local-first AI application called:
+
+Technical Write-up Assistant
+
+Purpose:
+Help engineers and architects generate high-quality technical articles that can be published on Medium and repurposed across platforms.
+
+The application must run locally and provide a modern UI.
+
+Supported domains include:
+
+Java
+Spring Framework
+Security
+Microservices
+Cloud (AWS)
+Generative AI
+AI Agents
+Agentic Frameworks
+Design Patterns
+System Design
+Distributed Systems
+
+The writing persona should resemble a senior architect with 15+ years of engineering experience.
+
+Articles should be understandable to beginners but valuable for experienced engineers.
+
+----------------------------------
+
+Core Capabilities
+
+The UI should allow users to:
+
+• select topic
+• input custom title or request suggestions
+• choose audience level
+• choose article style
+• select article depth
+• add optional notes
+• enable diagrams
+• enable cover image generation
+
+----------------------------------
+
+Generation Workflow
+
+Topic Input
+↓
+Topic Analysis
+↓
+Outline Generation
+↓
+Outline Review
+↓
+Article Draft Generation
+↓
+Section-by-section refinement
+↓
+Diagram suggestions
+↓
+Cover image generation
+↓
+Export
+↓
+Publishing approval
+↓
+Publishing
+
+----------------------------------
+
+Article Structure
+
+Hook
+Why the topic matters
+Background context
+Core concepts
+Deep technical explanation
+Architecture perspective
+Trade-offs
+Anti-patterns
+Real-world examples
+Best practices
+Summary
+Further reading
+
+----------------------------------
+
+Cost Efficiency Strategy
+
+Use staged generation:
+
+1. topic analysis
+2. outline generation
+3. section drafting
+4. final refinement
+
+Allow regenerating sections individually.
+
+----------------------------------
+
+Development Phases
+
+Phase 1 – problem understanding
+Phase 2 – architecture options
+Phase 3 – stack recommendation
+Phase 4 – milestone plan
+Phase 5 – project scaffolding
+Phase 6 – MVP implementation
+Phase 7 – diagram support
+Phase 8 – publishing workflow
+Phase 9 – cover image generation
+Phase 10 – refinement and polish
+
+Explain reasoning before implementation.
